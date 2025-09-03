@@ -1,0 +1,114 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ropa para Hombres</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    nav {
+      background-color: #444;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 30px;
+      text-align: center;
+    }
+    .productos {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .producto {
+      width: 250px;
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      padding: 15px;
+    }
+    .producto img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ropa para Hombres</h1>
+    <p>Estilo y comodidad para cada ocasion</p>
+  </header>
+
+  <nav>
+    <a href="../principal.html">Inicio</a>
+    <a href="hombre.html">Hombres</a>
+    <a href="mujer.html">Mujeres</a>
+    <a href="niños.html">Niños</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+
+  <section>
+    <h2>Nuestros Productos</h2>
+    <div class="productos">
+      <div class="producto">
+        <a href="camisa.html">
+          <img src="../imagenes/camisa.jpg" alt="Camisa para hombres">
+          <h3>Camisa Casual</h3>
+          <p>S/. 89.90</p>
+        </a>
+      </div>
+      <div class="producto">
+        <a href="jean.html">
+          <img src="../imagenes/jean.jpg" alt="Pantalon para hombres">
+          <h3>Pantalon Jeans</h3>
+          <p>S/. 119.90</p>
+        </a>
+      </div>
+      <div class="producto">
+        <a href="casaca.html">
+          <img src="../imagenes/casaca.jpg" alt="Casaca para hombres">
+          <h3>Casaca Deportiva</h3>
+          <p>S/. 149.90</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Tienda de Ropa - Todos los derechos reservados</p>
+  </footer>
+</body>
+</html>

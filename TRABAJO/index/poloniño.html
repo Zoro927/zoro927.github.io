@@ -1,0 +1,45 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pasarela de Pago - Polo Infantil</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f5f5f5; color: #333;}
+    header {background-color: #222; color: white; text-align: center; padding: 20px;}
+    .contenedor {max-width: 900px; margin: 30px auto; display: flex; flex-wrap: wrap; background-color: white; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.2); padding: 20px; gap: 20px;}
+    .imagen {flex: 1 1 300px;}
+    .imagen img {width: 100%; border-radius: 10px;}
+    .detalle {flex: 2 1 400px;}
+    .precio {font-size: 20px; font-weight: bold; color: #28a745;}
+    label {display: block; margin-top: 10px; font-weight: bold;}
+    select, input {width: 100%; padding: 8px; margin-top: 5px; border: 1px solid #ccc; border-radius: 5px;}
+    .btn-pago {display: inline-block; margin-top: 20px; padding: 12px 25px; background-color: #28a745; color: white; text-decoration: none; font-weight: bold; border-radius: 5px; transition: background 0.3s;}
+    .btn-pago:hover {background-color: #218838;}
+    footer {margin-top: 30px; background-color: #222; color: white; text-align: center; padding: 15px;}
+  </style>
+</head>
+<body>
+  <header><h1>Pasarela de Pago</h1></header>
+  <div class="contenedor">
+    <div class="imagen">
+      <img src="file:///C:/Users/Usuario/Desktop/TRABAJO/imagenes/Polo_Nino_100_Algodon_Azul_-_Le_Petit_Company.webp" alt="Polo Infantil">
+    </div>
+    <div class="detalle">
+      <h2>Polo Infantil</h2>
+      <p class="precio">S/. 39.90</p>
+      <p>Polo 100% algodón, suave y resistente. Ideal para el día a día de los niños, con diseños divertidos y coloridos.</p>
+      <form>
+        <label for="talla">Selecciona tu talla:</label>
+        <select id="talla"><option>2</option><option>4</option><option>6</option><option>8</option></select>
+        <label for="color">Selecciona el color:</label>
+        <select id="color"><option>Azul</option><option>Verde</option><option>Amarillo</option></select>
+        <label for="cantidad">Cantidad:</label>
+        <input type="number" value="1" min="1">
+        <a href="#" class="btn-pago">Proceder al Pago</a>
+      </form>
+    </div>
+  </div>
+  <footer><p>&copy; 2025 Tienda de Ropa - Todos los derechos reservados</p></footer>
+</body>
+</html>
